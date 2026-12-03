@@ -31,15 +31,6 @@ I love web development and building meaningful projects.
 
 ---
 
-## 📊 Estadísticas / Stats
-
-<div align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=RosaLlorente&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=RosaLlorente&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</div>
-
----
-
 ## 🐍 Actividad / Activity
 
 <div align="center">
